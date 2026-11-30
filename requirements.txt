@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib>=3.9
+seaborn
+missingno
+scikit-learn
+jupyter
+ipykernel
